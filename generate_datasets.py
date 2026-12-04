@@ -11,9 +11,11 @@ def generate_dataset():
         Example output:
         ```json
         [
-        {
-            "task": "Description of task",
-        },
+            {
+                "task": "Description of task",
+                "format": "json"/"python"/"regex",
+                "solution_criteria": ""
+            },
         ...additional
         ]
         ```

@@ -5,7 +5,7 @@ model = "claude-haiku-4-5"
 
 
 
-def chat(messages, system='', temperature=1.0, max_tokens=200, stop_sequences=None):
+def chat(messages, system='', temperature=1.0, max_tokens=1000, stop_sequences=None):
     params = {
         'model':model,
         'messages':messages,
